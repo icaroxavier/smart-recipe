@@ -2,10 +2,8 @@
 
 Web app that generates recipes with the OpenAI API. Describe the ingredients you have or a dish you want, and get a recipe with ingredients, tools and step-by-step instructions.
 
-**Live site:** [smartrecipe.vercel.app](https://smartrecipe.vercel.app)
-
 > [!NOTE]
-> Built in 2023 with OpenAI's `text-davinci-003` model, which has since been retired. Recipe generation needs a move to a current model to work again.
+> Built in 2023 with OpenAI's `text-davinci-003` model, which has since been retired. The app is no longer hosted, and recipe generation needs a move to a current model to work again.
 
 ## Features
 
